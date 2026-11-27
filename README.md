@@ -14,6 +14,28 @@ I'm a Full Stack Developer passionate about building modern, scalable, and user-
 - 🌱 Always learning and exploring new technologies
 - 💡 Passionate about problem-solving and clean code
 
+## 🛠️ Tech Stack & Tools
+
+### 💻 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&perline=4" alt="HTML CSS JavaScript React" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express&perline=4" alt="Node.js Express.js" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=4" alt="MongoDB MySQL" />
+</p>
+
+### 🔧 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4" alt="Git GitHub VS Code Vercel" />
+</p>
+
 ### 🛠️ What I Do
 
 - Frontend Development
