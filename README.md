@@ -53,7 +53,7 @@ I'm a Full Stack Developer passionate about building modern, scalable, and user-
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/Rizwan-Ullah913
+- GitHub: https://github.com/rizwanullahork
 - LinkedIn: https://linkedin.com/in/rizwanullahork
 - Portfolio: https://rizwan-ullah-portfolio.vercel.app
 - Email: rizwanullahork1@gmail.com
