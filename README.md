@@ -51,6 +51,15 @@ I'm a Full Stack Developer passionate about building modern, scalable, and user-
 - Contribute to open-source projects
 - Learn and explore emerging technologies
 
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=rizwanullahork&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rizwanullahork&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/rizwanullahork
