@@ -53,15 +53,17 @@ I'm a Full Stack Developer passionate about building modern, scalable, and user-
 
 
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=rizwanullahork&theme=dark" alt="GitHub Stats" width="90%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rizwanullahork&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="90%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rizwanullahork&theme=dark&hide_border=true&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71" alt="GitHub Streak" width="90%" />
+  <img src="https://streak-stats.demolab.com?user=rizwanullahork&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="90%" />
 </p>
+
 
 
 
